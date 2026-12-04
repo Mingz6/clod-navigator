@@ -3,7 +3,7 @@
 // @namespace    https://github.com/Mingz6/hackhub
 // @version      1.2.0
 // @description  AI-powered page navigation assistant for CLōD/Codex beginners. Type plain language questions, get visual guidance with spotlight highlights.
-// @author       Team VideCoding (Ming, Andrew-Anqi)
+// @author       Ming, Andrew-Anqi
 // @match        *://*/*
 // @include      *
 // @run-at       document-idle
